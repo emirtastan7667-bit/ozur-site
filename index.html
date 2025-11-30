@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Özür Dilerim</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0a0a0a;
+            font-family: "Poppins", sans-serif;
+            color: #fff;
+            text-align: center;
+        }
+
+        .neon-title {
+            font-size: 32px;
+            margin-top: 40px;
+            color: #ff8ad6;
+            text-shadow: 0 0 10px #ff4fc3, 0 0 20px #ff4fc3, 0 0 40px #ff4fc3;
+        }
+
+        .message-box {
+            margin: 30px auto;
+            width: 90%;
+            max-width: 600px;
+            background: rgba(255, 100, 180, 0.1);
+            border: 2px solid #ff6bcf;
+            box-shadow: 0 0 20px #ff4fc3;
+            border-radius: 15px;
+            padding: 20px;
+            font-size: 18px;
+        }
+
+        .btn-container {
+            margin-top: 40px;
+        }
+
+        button {
+            padding: 12px 22px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        #yesBtn {
+            background: #ff69c8;
+            color: white;
+            box-shadow: 0 0 15px #ff4fc3;
+        }
+
+        #noBtn {
+            background: #555;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="neon-title">Canım sevgilim... Özür dilerim 💗</h1>
+
+    <div class="message-box">
+        <p>
+            Seni üzmek istemezdim... Ne olursa olsun kalbimi kırdığını bilmeni
+            istemiyorum. Sen benim için değerlisin, güzel kalplisin ve ben seni
+            gerçekten kaybetmek istemiyorum. Yaptığım şey için çok üzgünüm ve bunu
+            telafi etmek istiyorum. Sensiz hiçbir şey aynı değil... Bana bir şans
+            daha verir misin güzelim?
+        </p>
+    </div>
+
+    <h2 class="neon-title">Benimle barışır mısın? 💞</h2>
+
+    <div class="btn-container">
+        <button id="yesBtn" onclick="evet()">Evet</button>
+        <button id="noBtn" onclick="hayir()">Hayır</button>
+    </div>
+
+    <script>
+        function evet() {
+            document.body.innerHTML = `
+                <h1 class="neon-title">Seni çok seviyorum! 💗</h1>
+                <p style='margin-top:20px;font-size:22px;'>Barıştığın için teşekkür ederim aşkım... 💞</p>
+            `;
+        }
+
+        function hayir() {
+            const noBtn = document.getElementById("noBtn");
+            let width = noBtn.offsetWidth;
+            let height = noBtn.offsetHeight;
+
+            if (width > 10) {
+                noBtn.style.width = width * 0.7 + "px";
+                noBtn.style.height = height * 0.7 + "px";
+                noBtn.style.fontSize = "14px";
+            } else {
+                noBtn.remove();
+            }
+        }
+    </script>
+</body>
+</html>
